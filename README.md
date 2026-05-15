@@ -49,7 +49,7 @@ I'm really interested in compilers, virtual machines and game engines. Hoping to
 - [JASM](https://github.com/ysufender/JASM), a custom assembly language that mainly assembles into byte-code. With the plans 
 of native compilation using QBE (maybe in far future).
 - [CSR](https://github.com/ysufender/CSR): Runtime for JASM byte-code with native call support.
-- [JASL](https://github.com/ysufender/JASL): WIP. Metaprogramming taken to absolute levels. A language for having fun.
+- [JASL](https://codeberg.org/ysufender/JASL): WIP. Metaprogramming taken to absolute levels. A language for having fun.
 
 ## In Progress Projects to be Made Public Sometime in the Future:
 - CSLB (Common Scripting Language Backend): 
@@ -62,9 +62,9 @@ semi-automate the process. It complicates things a little but I wanted to use th
 usable.
 
 Most Recent:  
-- [ShakeCpeare](https://github.com/ysufender/ysufender/blob/master/updates/ShakeCpeare.md) 
+- [ShakeCpeare](https://codeberg.org/ysufender/.profile/src/branch/master/updates/ShakeCpeare.md) 
 
-[See updates.md](https://github.com/ysufender/ysufender/blob/master/updates.md) for more
+[See updates.md](https://codeberg.org/ysufender/.profile/src/branch/master/updates.md) for more
 <br/> <br/><br/>
 <p align=center>
 	<text>I love Gwent btw</text>
