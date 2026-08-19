@@ -1,4 +1,3 @@
-
 <p align=center>
   <img 
   src=https://images.weserv.nl/?url=avatars.githubusercontent.com/u/64863810?v=4?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d
@@ -46,12 +45,14 @@ I'm really interested in compilers, virtual machines and game engines. Hoping to
 
 - The first 'real' project I made, from my early highschool years: [SlimScript](https://github.com/ysufender/SlimScript).
 - A little [library](https://github.com/ysufender/CLIParser) for handling command line input, for creating command line tools.
-- [JASM](https://github.com/ysufender/JASM), a custom assembly language that mainly assembles into byte-code. With the plans 
+- [JASM](https://github.com/ysufender/JASM) (Cancelled), a custom assembly language that mainly assembles into byte-code. With the plans 
 of native compilation using QBE (maybe in far future).
-- [CSR](https://github.com/ysufender/CSR): Runtime for JASM byte-code with native call support.
-- [JASL](https://codeberg.org/ysufender/JASL): WIP. Metaprogramming taken to absolute levels. A language for having fun.
+- [CSR](https://github.com/ysufender/CSR) (Cancelled): Runtime for JASM byte-code with native call support.
+- [Cole](https://codeberg.org/ysufender/Cole): WIP. A Zig inspired language with deterministic compile time execution.
 
 ## In Progress Projects to be Made Public Sometime in the Future:
+
+## Cancelled projects
 - CSLB (Common Scripting Language Backend): 
 	- An LLVM like backend for scripting languages, because why not?
 
