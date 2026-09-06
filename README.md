@@ -65,7 +65,7 @@ of native compilation using QBE (maybe in far future).
 ## Dev Updates
 
 > NOTICE: I have a blog now, and I post my devblog there. This section will not be updated anymore.
-> Check the [blog](https://ysufenderosmanoglu.tech) instead.
+> Check the [blog](https://yusufenderosmanoglu.tech) instead.
 
 I occasionally write update readmes about what I'm currently doing. I use a script, written in [SlimScript](https://github.com/ysufender/SlimScript), to
 semi-automate the process. It complicates things a little but I wanted to use the language for something useful, therefore proving that it is, although not so practical,
