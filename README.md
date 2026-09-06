@@ -53,6 +53,8 @@ I'm really interested in compilers, virtual machines and game engines. Hoping to
 of native compilation using QBE (maybe in far future).
 - [CSR](https://github.com/ysufender/CSR) (Cancelled): Runtime for JASM byte-code with native call support.
 - [Cole](https://codeberg.org/ysufender/Cole): WIP. A Zig inspired language with deterministic compile time execution.
+- [Efile](https://codeberg.org/ysufender/Efile): A small Makefile alternative, written in Lua, for ease of use, for small projects.
+- [ETSSOS](https://codeberg.org/ysufender/etssos): An attempt to build an RTOS from bare metal on ESP8266, handwritten all by myself.
 
 ## In Progress Projects to be Made Public Sometime in the Future:
 
@@ -61,6 +63,9 @@ of native compilation using QBE (maybe in far future).
 	- An LLVM like backend for scripting languages, because why not?
 
 ## Dev Updates
+
+> NOTICE: I have a blog now, and I post my devblog there. This section will not be updated anymore.
+> Check the [blog](https://ysufenderosmanoglu.tech) instead.
 
 I occasionally write update readmes about what I'm currently doing. I use a script, written in [SlimScript](https://github.com/ysufender/SlimScript), to
 semi-automate the process. It complicates things a little but I wanted to use the language for something useful, therefore proving that it is, although not so practical,
