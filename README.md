@@ -39,7 +39,7 @@
 
 # Greetings!
 
-I'm Yusuf, a second-year to be Computer Engineering student, interested in graphics, game engines, compiler design and overall low-level topics. 
+I'm Yusuf, a former Computer and current first year Electrics & Electronics Engineering student, interested in graphics, game engines, compiler design and overall low-level topics. 
 
 I try to learn things all on my own, therefore I miserably fail trying but occasionally I manage to create something good and learn a little from it. The cycle continues.
 
@@ -55,6 +55,7 @@ of native compilation using QBE (maybe in far future).
 - [Cole](https://codeberg.org/ysufender/Cole): WIP. A Zig inspired language with deterministic compile time execution.
 - [Efile](https://codeberg.org/ysufender/Efile): A small Makefile alternative, written in Lua, for ease of use, for small projects.
 - [ETSSOS](https://codeberg.org/ysufender/etssos): An attempt to build an RTOS from bare metal on ESP8266, handwritten all by myself.
+- [Jedy](https://codeberg.org/ysufender/Jedy): A small terminal based text editor written in modern C++.
 
 ## In Progress Projects to be Made Public Sometime in the Future:
 
