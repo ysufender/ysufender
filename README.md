@@ -52,7 +52,7 @@ I'm really interested in compilers, virtual machines and game engines. Hoping to
 - [JASM](https://github.com/ysufender/JASM) (Cancelled), a custom assembly language that mainly assembles into byte-code. With the plans 
 of native compilation using QBE (maybe in far future).
 - [CSR](https://github.com/ysufender/CSR) (Cancelled): Runtime for JASM byte-code with native call support.
-- [Cole](https://codeberg.org/ysufender/Cole): WIP. A Zig inspired language with deterministic compile time execution.
+- [Cole](https://codeberg.org/ysufender/Cole): A Zig inspired language with deterministic and powerful compile time execution.
 - [Efile](https://codeberg.org/ysufender/Efile): A small Makefile alternative, written in Lua, for ease of use, for small projects.
 - [ETSSOS](https://codeberg.org/ysufender/etssos): An attempt to build an RTOS from bare metal on ESP8266, handwritten all by myself.
 - [Jedy](https://codeberg.org/ysufender/Jedy): A small terminal based text editor written in modern C++.
