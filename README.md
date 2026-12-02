@@ -56,6 +56,7 @@ of native compilation using QBE (maybe in far future).
 - [Efile](https://codeberg.org/ysufender/Efile): A small Makefile alternative, written in Lua, for ease of use, for small projects.
 - [ETSSOS](https://codeberg.org/ysufender/etssos): An attempt to build an RTOS from bare metal on ESP8266, handwritten all by myself.
 - [Jedy](https://codeberg.org/ysufender/Jedy): A small terminal based text editor written in modern C++.
+- [Testy](https://codeberg.org/ysufender/Testy): A simple stdout comparing testing framework written in Lua, for projects that are unsuitable for unit tests.
 
 ## In Progress Projects to be Made Public Sometime in the Future:
 
